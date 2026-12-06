@@ -67,11 +67,11 @@ document.querySelectorAll('[data-chapter-share]').forEach((button) => {
 });
 
 const chapterEnd = document.querySelector('.chapter-end');
-if (chapterEnd && chapterNumber === '3' && !document.querySelector('.chapter-countdown')) {
+if (chapterEnd && chapterNumber === '4' && !document.querySelector('.chapter-countdown')) {
   const countdown = document.createElement('section');
   countdown.className = 'chapter-countdown';
-  countdown.setAttribute('aria-label', 'Countdown to Chapter Four release');
-  countdown.innerHTML = '<span>Next chapter · Chapter Four</span><strong data-release-countdown="2026-12-06T08:00:00-07:00">Loading countdown…</strong><small>December 6 · 8 AM MST</small>';
+  countdown.setAttribute('aria-label', 'Countdown to Chapter Five release');
+  countdown.innerHTML = '<span>Next chapter · Chapter Five</span><strong data-release-countdown="2027-01-03T08:00:00-07:00">Loading countdown…</strong><small>January 3 · 8 AM MST</small>';
   chapterEnd.before(countdown);
 }
 
@@ -83,7 +83,7 @@ document.querySelectorAll('[data-release-countdown]').forEach((countdown) => {
     const remaining = releaseTime - Date.now();
 
     if (remaining <= 0) {
-      countdown.textContent = 'Chapter Four is here';
+      countdown.textContent = 'Chapter Five is here';
       clearInterval(countdownInterval);
       return;
     }
